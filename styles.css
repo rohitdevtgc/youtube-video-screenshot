@@ -1,0 +1,29 @@
+#yt-frame-saver-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.9;
+  transition: opacity 0.2s;
+  padding: 0;
+  margin: 0;
+}
+
+#yt-frame-saver-btn:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+#yt-frame-saver-btn:active {
+  transform: scale(0.95);
+}
+
+#yt-frame-saver-btn svg {
+  pointer-events: none;
+}
